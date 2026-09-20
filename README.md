@@ -123,3 +123,8 @@ HIPAA/HITRUST | FedRAMP High | SOC 2 | NIST 800-53 | Zero Trust
 
 ## Author
 **Kehinde (Kenny) Ogunlowo** — [citadelcloudmanagement.com](https://citadelcloudmanagement.com) | kogunlowo@gmail.com | [LinkedIn](https://linkedin.com/in/kehinde-ogunlowo)
+
+<!-- architecture -->
+## Architecture
+
+![Architecture diagram](docs/architecture.svg)
